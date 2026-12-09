@@ -1,8 +1,15 @@
 package main
 
-import "fmt"
-
+import (
+	"fmt"
+)
+ 
 func main() {
-	fmt.Println("Olá mundo!")	
-}
 
+	for x := 1; x  <= 3; x++{
+		for i := 1; i <= 9; i += 2{
+			fmt.Printf("I=%v\n", i)
+		}
+	}
+
+} 
